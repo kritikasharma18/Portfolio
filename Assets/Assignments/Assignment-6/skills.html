@@ -10,7 +10,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: linear-gradient(90deg,greenyellow,orange);
+            background: linear-gradient(90deg,#e0e3f7,#cdd2f0);
         }
         ul,nav{
             height:10%;
@@ -25,12 +25,14 @@
             list-style-type: none;
         }
         a{
-            color: black;
+            color: #1e3a5f;
             text-decoration: none;
         }
         li:hover{
             font-size:30px;
-            text-decoration: underline;
+        }
+        #active-page{
+            border-bottom:1px solid #1e3a5f;
         }
     </style>
 </head>
@@ -38,10 +40,10 @@
     <div class="box">
         <nav>
             <ul>
-                <li><a href="index.html\">home</a></li>
+                <li><a href="index.html">home</a></li>
                 <li><a href="about.html">about us</a></li>
                 <li><a href="assignment.html">assignments</a></li>
-                <li><a href="skills.html">skills</a></li>
+                <li id="active-page"><a href="skills.html">skills</a></li>
                 <li><a href="contact.html">contact</a></li>
             </ul>
         </nav>
