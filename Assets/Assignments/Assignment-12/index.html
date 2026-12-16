@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Pushkar</title>
+    <meta name="description" content="Explore Pushkar, Rajasthan: temples, traditional foods and the Pushkar Fair.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;            
+        }
+         :root{
+            --terracotta: #C45B28;
+            --marigold: #E8A83E;
+            --beige: #F3D7A0;
+            --red: #9E3935;
+            --brown: #593C2B;
+        }
+       body{
+        height: 100vh;
+        background-color:#F8F3E9;
+       }
+       header{
+            height: 20%;
+            /* background-color: var(--terracotta); */
+            /* color: wheat; */
+            /* text-align: center; */
+            /* font-size: 3rem; */
+            /* line-height: 165px;  */
+            width: 100%;
+            background-image: url(images/Explore\ Pushkar\ Heritage\ Travel\ Website.png);
+            background-size:fill;
+            object-fit: fill;
+        }
+        section{
+            height: 70%;
+            display: flex;
+            justify-content: space-between;
+        }
+        footer{
+            height: 10%;
+            background-color: var(--brown);
+            color: wheat;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            /* font-size: 2.6rem; */
+        }
+        .icon{
+            height: 100%;
+            width: 25%;
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            /* border: 1px solid black; */
+            justify-content: center;
+        }
+        .icon i{
+            color: wheat;
+        }
+        .icon i:hover{
+            height: 30px;
+            color: rgb(254, 245, 228);
+        }
+        .left,.right{
+            height: 100%;
+            width: 20%;
+        }
+        .center{
+            height: 100%;
+            width:60%;
+        }
+         .left ul{
+            height: 50%;
+            width: 100%;
+            /* border: 1px solid black; */
+        }
+        .left ul li{
+            height: 20%;
+            width: 90%;
+            border: 2px solid white;
+            background-color:#6b1726;
+            color: wheat;
+            margin-left:15px;
+            font-size:x-large;
+            display: flex;
+            align-items: center;
+            justify-content:center;
+            gap: 20px;
+            line-height: 2.2;
+            margin-top: 40px;
+            border-radius:10px;
+        }
+        .left ul li {
+            transition: 0.3s ease;
+            cursor: pointer;
+        }
+
+        .left ul li:hover {
+            background-color: #A9472D;
+            transform: translateX(5px);
+        }
+        .right{
+            text-align: center;
+            margin-right: 0%;
+        }
+        .right p ,.right h3{
+            margin:20px 0;
+        }
+        a{
+            text-decoration: none;
+        }
+        .left ul li a{
+            display: block;
+            color: wheat;
+        }
+        .left ul{
+            list-style: none;
+        }
+        .right h3{
+            margin-top: 83px;
+            font-size:28px;
+            color:#5a0716 ;
+            font-weight: 800;
+        }
+        .right h4{
+            font-size: 22px;
+            margin-top:30px;
+            color: #6b1726;
+            font-weight: 500;
+        }
+        @media (max-width: 800px){
+            body{ height: auto; }
+            header{ height: auto; line-height: 1.3; padding: 20px 10px; }
+            section{ height: auto; flex-direction: column; }
+            .left, .right, .center{ width: 100%; height: auto; }
+            .left ul{ height: auto; padding-bottom: 20px; }
+            .left ul li{ height: auto; width: 90%; line-height: 2; }
+            .center{ height: 75vh; }
+            .right h3{ margin-top: 30px; }
+            footer{ height: auto; padding: 15px 0; flex-direction: column; gap: 12px; }
+            .icon{ width: auto; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header></header>
+    <section>
+        <div class="left">
+            <ul>
+                <li><i class="fas fa-solid fa-house"></i><a href="home.html" target="page">Home</a></li>
+                <li><i class="fa-solid fa-place-of-worship" ></i><a href="temples.html" target="page">Temples</a></li>
+                <li><i class="fa-solid fa-utensils"></i><a href="foods.html" target="page">Foods</a></li>
+                <li><i class="fa-solid fa-horse"></i><a href="fair.html" target="page">Pushkar Fair</a></li>
+                <li><i class="fa-solid fa-circle-info"></i><a href="about.html" target="page">About Us</a></li>
+            </ul>
+        </div>
+        <div class="center">
+            <iframe src="home.html" title="Pushkar pages" style="border:0" height="100%" width="100%" name="page"></iframe>
+        </div>
+        <div class="right">
+            <h3>How to Reach?</h3>
+            <h4><i class="	fa-solid fa-spa"></i>What?</h4>
+            <p>Pushkar is a city of temples.</p>
+            <h4><i class="fa-solid fa-location-dot"></i>Where?</h4>
+            <p>Located near Ajmer, Rajasthan.</p>
+            <h4><i class="fa-solid fa-train"></i>How?</h4>
+            <p>You can reach by air, train or car.</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy;  Pushkar, Rajasthan 2026</p>
+        <div class="icon">
+            <a href="tel:+919571138713" aria-label="Call Kritika"><i class="fas fa-phone"></i></a>
+                <a href="https://wa.me/919571138713" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:kritikasharma182009@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+    </footer>
+</body>
+</html>

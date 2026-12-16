@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intractive-colour-card</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color:#FFF8F0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Poppins', sans-serif;
+        }
+        h1 {
+            font-family: Georgia, serif;
+            font-size: 7rem;
+            opacity: 0.25;
+            color: #E8D9EE;
+            line-height: 1;
+        }
+        p {
+            font-size: 2.5rem;
+            text-align: center;
+            transform: translateY(-15px);
+        }
+        .box {
+            height: 60%;
+            width: 60%;
+            border: 1px solid #E8DDED;
+            border-radius: 30px;
+            color: white;
+            line-height: 1.5;
+            text-align: center;
+            transition: 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+        .box:has(#a1:checked) {
+            background: #748DA6;
+        }
+        .box:has(#a2:checked) {
+            background:#C58F91;
+        }
+        .box:has(#a3:checked) {
+            background:#A8B89A;
+        }
+        .box:has(#a4:checked) {
+            background:#D6B77A;
+        }
+        .box:has(#a5:checked) {
+            background:#765344;
+        }
+        label {
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            display: inline-block;
+            cursor: pointer;
+        }
+        label[for="a1"] {
+            background: #748DA6;
+        }
+        label[for="a2"] {
+            background:#C58F91;
+        }
+        label[for="a3"] {
+            background:#A8B89A;
+        }
+        label[for="a4"] {
+            background:#D6B77A;
+        }
+        label[for="a5"] {
+            background:#765344;
+        }
+        input {
+            display: none;
+        }
+        .button {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+        .b {
+            border: 3px solid rgba(255, 255, 255, .25);
+        }
+        .b:hover {
+            transform: scale(1.15);
+        }
+        .b1:has(#a1:checked),
+        .b2:has(#a2:checked),
+        .b3:has(#a3:checked),
+        .b4:has(#a4:checked),
+        .b5:has(#a5:checked) {
+            transform: scale(1.15);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>&ldquo;</h1>
+        <p>The Best way to predict the <i>Future</i> is to <br>Create it.</p>
+        <i>&mdash; Peter Dructer</i>
+        <div class="button">
+            <label for="a1" class="b b1"><input type="radio" name="hello" id="a1" checked></label>
+            <label for="a2" class="b b2"><input type="radio" name="hello" id="a2"></label>
+            <label for="a3" class="b b3"><input type="radio" name="hello" id="a3"></label>
+            <label for="a4" class="b b4"><input type="radio" name="hello" id="a4"></label>
+            <label for="a5" class="b b5"><input type="radio" name="hello" id="a5"></label>
+        </div>
+    </div>
+</body>
+</html>
