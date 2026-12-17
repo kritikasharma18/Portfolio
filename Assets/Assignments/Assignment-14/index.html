@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            width: 100%;
+            background: linear-gradient(rgb(224, 41, 20),orangered,rgb(245, 184, 156));
+            font-family: Georgia, 'Times New Roman', serif;
+        }
+        header{
+            height: 10%;
+            width: 100%;
+            background: linear-gradient(45deg, #5a6b30, #3b461f, #5a6b30);
+            text-align: center;
+            margin-top: 0%;
+            color:beige;
+        }
+        h1{
+            font-size: 45px;
+            line-height:1.8;
+            font-weight: bold;
+        }
+        .con{
+            height: 90%;
+            width: 100%;
+            /* border: 1px solid black; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box{
+            height: 85%;
+            width: 28%;
+            background-color:rgb(255, 237, 211);
+            border-radius: 22px;
+            line-height: 1.7;
+            color:#556330;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+        .image{
+            height: 30%;
+            width: 100%;
+            /* border: 1px solid black; */
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            border: 1px none;
+            border-top-left-radius: 22px;
+            border-top-right-radius: 22px;
+        }
+        ul{
+            list-style-type: none;
+        }
+        .ingredients{
+            height: auto;
+            width: 90%;
+            /* border: 1px solid black; */
+            margin-left:3%;
+        }
+        .ingredients h2{
+            font-size: 32px;
+            color: #4f5f2a;
+            line-height: 1.4;
+            margin-top: 8px;
+        }
+        .ingredients p{
+            font-size: 16px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #8e9a6a;
+            margin-bottom: 10px;
+        }
+        h3{
+            display: inline-block;
+            background-color: #5a6b30;
+            color: beige;
+            font-size: 18px;
+            padding: 0 18px;
+            border-radius: 20px;
+            line-height: 1.5;
+            margin: 6px 0;
+        }
+        .ingredients li{
+            border-bottom: 1px dashed #efc99a;
+        }
+        input{
+            accent-color: orange;
+            width: 15px;
+            height: 15px;
+            border: 1.5px solid #385c38;
+            border-radius: 3px;
+            background-color:rgb(255, 237, 211) ;
+            margin-right: 10px;
+        }
+        input:checked{
+            background-color: orange;
+            /* border-color: orange; */
+        }
+        .steps{
+            height: auto;
+            width: 90%;
+            margin-left: 3%;
+            padding-bottom: 14px;
+        }
+        .steps ul{
+            counter-reset: step;
+        }
+        li{
+            margin-left: 35px;
+        }
+        .steps li{
+            counter-increment: step;
+            position: relative;
+            margin-bottom: 4px;
+            margin-top: 8px;
+            margin-left: 50px;
+        }
+        .steps li::before{
+            content: counter(step);
+            position: absolute;
+            left: -38px;
+            top: 4px;
+            display: flex;
+            align-items: center;
+            justify-content:space-evenly;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            background-color: #5a6b30;
+            color: beige;
+            font-size: 17px;
+        }
+    </style>
+</head>
+<body>
+    <header><h1>Advertisement</h1></header>
+    <div class="con">
+        <div class="box">
+            <div class="image">
+                <img src="Pasta.png" alt="Delicious Pasta ">
+            </div>
+            <div class="ingredients">
+                <h2>Vegetable Pasta</h2>
+                <p>Serves 2 - Meal</p>
+                <h3>Ingredients</h3>
+                <ul>
+                    <li><label for=""><input type="checkbox" name="" id=""><span>2 Bowl of Pasta</span></label></li>
+                    <li><label for=""><input type="checkbox" name="" id=""><span>Chopped Vegetables</span></label></li>
+                    <li><label for=""><input type="checkbox" name="" id=""><span>2 tspn Olive oil</span></label></li>
+                    <li><label for=""><input type="checkbox" name="" id=""><span>Salt & Pepper</span></label></li>
+                </ul>
+            </div>
+            <div class="steps">
+                <h3>Steps</h3>
+                <ul>
+                    <li> Boil pasta for 10-15min until it's tender.</li>
+                    <li> Saute the chopped vegetables.</li>
+                    <li> Mix the pasta with the veggies and add the spices. And let it cook for 5min.  </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
